@@ -2,7 +2,7 @@ import java.util.LinkedList;
 import java.util.Queue;
 
 public class BlockingQueue<T> {
-    private final Queue<T> queue = new LinkedList<>();;
+    private final Queue<T> queue = new LinkedList<>();
     private final int capacity;
     private int size = 0;
     private final Object lock = new Object();
